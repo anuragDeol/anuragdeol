@@ -1,6 +1,6 @@
 ### Software engineer. Web apps and customer data.
 
-Based in Noida, India. I build web apps end to end, and I know customer data from the first line of tracking code to the final report.
+I build web apps end to end, and I know customer data from the first line of tracking code to the final report.
 
 **Now** · Technical Product Consultant at Adobe, debugging Adobe Experience Platform setups for enterprise teams  
 **Before** · Software Engineer at Deskera, building the AI Copilot chat app  
@@ -31,5 +31,4 @@ AEP Web SDK · Tags · Datastreams · XDM · Real-Time CDP · Journey Optimizer 
 
 <br>
 
-Open to software engineering and AEP developer roles.  
-[LeetCode](https://leetcode.com/u/anuragdeol/)
+Open to software engineering and AEP developer roles.
