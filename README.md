@@ -1,34 +1,28 @@
-### Software engineer. Web apps and customer data.
+# Hi, I'm Anurag
 
-I build web apps end to end, and I know customer data from the first line of tracking code to the final report.
+I fix what breaks, and build what's missing.
 
-**Now** · Technical Product Consultant at Adobe, debugging Adobe Experience Platform setups for enterprise teams  
-**Before** · Software Engineer at Deskera, building the AI Copilot chat app  
-**Studied** · B.Tech, NIFTEM
+I'm a **Technical Product Consultant at Adobe**, where I help enterprise teams get their customer data working on **Adobe Experience Platform**. Before that, I was a **Software Engineer at Deskera**, building their AI Copilot chat app.
 
-<br>
+In short: I speak both *engineer* and *customer*, and I'm fluent in turning messy problems into clean fixes.
 
-### Selected work
+## What I work with
 
-**[BrewBay](https://github.com/anuragDeol/brewbay-store)** · [live](https://anuragdeol.github.io/brewbay-store)  
-A coffee shop that sells nothing, tracked like it sells everything. Adobe Client Data Layer and Web SDK, with data flowing into both Adobe Analytics and AEP.
+- **Adobe Experience Platform:** Web SDK, Tags, Datastreams, XDM schemas & datasets
+- **Activation & analysis:** Real-Time CDP, Journey Optimizer, Customer Journey Analytics, Query Service, APIs
+- **Building:** web apps with React, Next.js and TypeScript
 
-**[Track Expense](https://github.com/anuragDeol/track-expense)** · [live](https://track-expense-self.vercel.app)  
-Every rupee, day by day. React on the front, Express and MongoDB behind it, with session-based login.
+## Things I've built
 
-**[DSA Handbook](https://github.com/anuragDeol/DSA-Handbook)**  
-My LeetCode solutions, sorted by pattern and written to be re-read.
+- **[BrewBay](https://github.com/anuragDeol/brewbay-store)** – a demo coffee & tea store with a full Adobe Analytics + AEP setup through Web SDK. Real tracking on a fake shop. The coffee is also fake, sadly (But that shouldn't stop you from exploring it).
+- **[PC Table](https://github.com/anuragDeol/pc-table)** – a Windows app that lays out everything on your PC in plain, sorted packets, so anyone can clean it up without fear. Fully offline.
 
-**PC Table** · in progress  
-A Windows app that lays out everything on your PC in plain, sorted groups, so anyone can clean it up safely. Fully offline.
+## How I work
 
-<br>
+- **I own it.** If it's on my desk, it gets solved – start to finish.
+- **Customers stay happy.** I strive for zero negative customer feedback.
+- **Simple wins.** I like products that do one thing, and do it really, really well.
 
-### Toolkit
+## Right now
 
-React · Next.js · TypeScript · Node.js · Express · MongoDB  
-AEP Web SDK · Tags · Datastreams · XDM · Real-Time CDP · Journey Optimizer · CJA · Query Service
-
-<br>
-
-Open to software engineering and AEP developer roles.
+Open to <ins>**Software Engineering**</ins> and <ins>**AEP Developer**</ins> roles. If you're solving a genuine problem via software, let's talk.
